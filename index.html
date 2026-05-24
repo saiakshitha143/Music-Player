@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Music Player</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="music-player">
+        <!-- Main Player Section -->
+        <div class="player-container">
+            <!-- Album Art -->
+            <div class="album-art">
+                <img src="https://via.placeholder.com/300" alt="Album Art" id="album-art">
+                <div class="album-art-overlay">
+                    <i class="fas fa-music"></i>
+                </div>
+            </div>
+
+            <!-- Song Info -->
+            <div class="song-info">
+                <h2 id="song-title">Select a Song</h2>
+                <p id="artist-name">Artist Name</p>
+            </div>
+
+            <!-- Progress Bar -->
+            <div class="progress-container">
+                <span id="current-time">0:00</span>
+                <div class="progress-bar" id="progress-bar">
+                    <div class="progress" id="progress"></div>
+                </div>
+                <span id="duration">0:00</span>
+            </div>
+
+            <!-- Controls -->
+            <div class="controls">
+                <button class="control-btn" id="shuffle" title="Shuffle">
+                    <i class="fas fa-random"></i>
+                </button>
+                <button class="control-btn" id="prev" title="Previous">
+                    <i class="fas fa-step-backward"></i>
+                </button>
+                <button class="control-btn play-btn" id="play" title="Play/Pause">
+                    <i class="fas fa-play"></i>
+                </button>
+                <button class="control-btn" id="next" title="Next">
+                    <i class="fas fa-step-forward"></i>
+                </button>
+                <button class="control-btn" id="repeat" title="Repeat">
+                    <i class="fas fa-redo"></i>
+                </button>
+            </div>
+
+            <!-- Volume Control -->
+            <div class="volume-container">
+                <i class="fas fa-volume-down"></i>
+                <div class="volume-bar" id="volume-bar">
+                    <div class="volume-level" id="volume-level"></div>
+                </div>
+                <i class="fas fa-volume-up"></i>
+                <span id="volume-text">70%</span>
+            </div>
+        </div>
+
+        <!-- Playlist Section -->
+        <div class="playlist-container">
+            <h3><i class="fas fa-list-music"></i> Playlist</h3>
+            <div class="playlist" id="playlist">
+                <!-- Playlist items will be added dynamically -->
+            </div>
+            
+            <!-- Autoplay Toggle -->
+            <div class="autoplay-container">
+                <label class="toggle-switch">
+                    <input type="checkbox" id="autoplay" checked>
+                    <span class="slider"></span>
+                </label>
+                <span>Autoplay</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Hidden Audio Element -->
+    <audio id="audio"></audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
